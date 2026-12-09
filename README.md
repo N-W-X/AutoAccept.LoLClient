@@ -41,7 +41,7 @@ py -m pip install -r requirements.txt
 
 ## Configuration
 
-The application expects `accept.png` in the same directory as `main.py`.
+The application expects an image named `accept.png` in the same directory as `main.py`.
 
 1. When the match acceptance prompt is visible, capture only the **Accept** button area.
 2. Save the screenshot as `accept.png`.
@@ -75,7 +75,7 @@ AutoAccept.LoLClient/
 ├── requirements.txt
 ├── install_dependencies.bat
 ├── run.bat
-├── accept.png              # User-provided reference image (not included)
+├── accept.png
 ├── README.md
 └── .gitignore
 ```
